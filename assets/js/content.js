@@ -125,7 +125,7 @@ window.SITE = {
       },
       {
         no: "03",
-        name: "Danial & Ainnur",
+        name: "DIGITAL WEDDING INVITATIONS",
         description: "Digital wedding invitation for Danial and Ainnur's reception, with event details, location and RSVP.",
         tech: [],
         year: "2026",
@@ -135,7 +135,7 @@ window.SITE = {
       },
       {
         no: "04",
-        name: "Ayu Sazirah",
+        name: "PORTFOLIO",
         description: "Personal profile website for Ayu Sazirah, Vice President at MoneySave, covering corporate and SME financing.",
         tech: [],
         year: "2026",
